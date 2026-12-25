@@ -1,2 +1,2 @@
 # hutech-coursework
-University courseworka and exercises at HUTECH
+University coursework and exercises at HUTECH
